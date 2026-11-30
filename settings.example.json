@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(rm -rf .*)",
+      "Bash(curl * | sh)",
+      "Bash(wget * | sh)",
+      "Read(.venv/**)",
+      "Read(.idea/**)",
+      "Read(node_modules/**)",
+      "Read(dist/**)",
+      "Read(build/**)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git commit --amend*)",
+      "Bash(npm publish*)"
+    ],
+    "allow": [
+      "Bash(.venv/Scripts/python.exe *)",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Bash(node *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add*)",
+      "Bash(git commit -m *)",
+      "Read(**)",
+      "Write(**)",
+      "Edit(**)",
+      "Glob(**)",
+      "Grep(**)",
+      "WebFetch(*)",
+      "WebSearch(*)"
+    ]
+  },
+  "env": {
+    "PYTHONPATH": ".venv/Lib/site-packages",
+    "NODE_PATH": "node_modules"
+  },
+  "includeCoAuthoredBy": true,
+  "effortLevel": "medium"
+}

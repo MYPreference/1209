@@ -138,3 +138,18 @@ dmypy.json
 
 # Cython debug symbols
 cython_debug/
+
+# Claude Code
+settings.json
+settings.local.json
+.claude/settings.local.json
+
+# Misc garbage
+probe.txt
+*.tmp
+*.temp
+logs/
+*.log
+debug.log
+chenguang.db
+chenguang.db-journal
